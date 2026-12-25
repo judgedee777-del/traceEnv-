@@ -11,6 +11,13 @@ import statistics
 import sys
 import time
 
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DEMO_DIR = ROOT / "examples" / "demo_guard"
 sys.path.insert(0, str(DEMO_DIR))

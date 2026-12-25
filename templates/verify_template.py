@@ -17,6 +17,13 @@ import subprocess
 import sys
 import time
 
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
 CASE_DIR = pathlib.Path(__file__).resolve().parent
 _DEFAULT_SHARED_ROOT = pathlib.Path(r"__TRACE_ENV_ROOT_PLACEHOLDER__")
 if CASE_DIR.parent.name in ("cases", "examples") and (CASE_DIR.parents[1] / "templates").is_dir():
