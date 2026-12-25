@@ -1,0 +1,29 @@
+{
+  "url": "https://demo.example.test/api/v1/items?page=1&nonce=1760000001&sign=9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+  "method": "GET",
+  "status": 200,
+  "params": {
+    "query": [
+      { "name": "page", "value": "1" },
+      { "name": "nonce", "value": "1760000001" },
+      { "name": "sign", "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08" }
+    ]
+  },
+  "requestHeaders": [
+    { "name": "User-Agent", "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" },
+    { "name": "X-Guard-Token", "value": "v2#ZGVtb19ndWFyZF90b2tlbl9wYXlsb2FkXzIwMjY=" }
+  ],
+  "requestCookies": [
+    { "name": "sid", "value": "demo_session_001" },
+    { "name": "guard_fp", "value": "fp_demo_991a8b" }
+  ],
+  "responseCookies": [
+    { "name": "sid", "value": "demo_session_001", "httpOnly": true }
+  ],
+  "stack": {
+    "frames": [
+      { "func": "sendItemsRequest", "file": "https://demo.example.test/static/app.js", "line": 128 },
+      { "func": "sign", "file": "https://demo.example.test/static/mock_guard_sdk.js", "line": 42 }
+    ]
+  }
+}

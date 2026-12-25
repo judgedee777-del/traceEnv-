@@ -1,0 +1,16 @@
+# 忽略本地私有案例与抓包产物（防止误提交真实站点 Cookie、会话或业务脚本）
+cases/*
+!cases/.gitkeep
+
+# 运行时自动生成的分析报告与临时目录
+**/reports/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.jsonl
+!examples/demo_guard/trace/**/*.jsonl
+output/
+node_modules/
+.DS_Store
+Thumbs.db

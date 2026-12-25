@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceenv"
+version = "1.0.0"
+description = "40-point anti-detection isolated JS browser sandbox & 6-stage AI-CLI reverse engineering workflow"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = [
+  "javascript",
+  "sandbox",
+  "browser-emulation",
+  "anti-detection",
+  "reverse-engineering",
+  "domtrace",
+  "ai-cli",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+tls = ["curl_cffi>=0.7.0"]
+
+[project.scripts]
+trace-env = "traceenv.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/judgedee777-del/traceEnv-"
+Repository = "https://github.com/judgedee777-del/traceEnv-"
+Issues = "https://github.com/judgedee777-del/traceEnv-/issues"
+
+[tool.setuptools.packages.find]
+include = ["traceenv*"]

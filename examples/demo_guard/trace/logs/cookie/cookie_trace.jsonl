@@ -1,0 +1,1 @@
+{"type":"cookieWrites","source":"document.cookie","ctx_origin":"https://demo.example.test","name":"guard_fp","value":"fp_demo_991a8b","stack":[{"func":"sign","file":"https://demo.example.test/static/mock_guard_sdk.js","line":35}]}

@@ -1,0 +1,23 @@
+{
+  "name": "trace-env-sandbox",
+  "version": "1.0.0",
+  "description": "40 项反检测隔离 JS 浏览器沙箱基座与面向 AI-CLI 协同的 6 阶段前端分析工作流",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/test_sandbox_40.mjs",
+    "self-check": "node --allow-natives-syntax templates/runner_vm.js --env templates/env_base.js --self-check"
+  },
+  "keywords": [
+    "javascript",
+    "sandbox",
+    "vm",
+    "browser-emulation",
+    "anti-detection",
+    "reverse-engineering",
+    "domtrace",
+    "ai-cli"
+  ]
+}

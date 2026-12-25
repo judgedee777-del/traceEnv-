@@ -1,0 +1,25 @@
+{
+  "description": "demo_guard 离线确定性对拍基线样本（零网络依赖）",
+  "samples": [
+    {
+      "name": "query_page_1",
+      "payload": { "action": "query", "page": 1, "nonce": "n001" },
+      "expected": {
+        "ok": true,
+        "passedChecks": 7,
+        "seed": "demo-seed-2026",
+        "sign": "dg1_cd85a902daee9e65"
+      }
+    },
+    {
+      "name": "detail_page_2",
+      "payload": { "action": "detail", "page": 2, "nonce": "n002" },
+      "expected": {
+        "ok": true,
+        "passedChecks": 7,
+        "seed": "demo-seed-2026",
+        "sign": "dg1_996b56636c69d545"
+      }
+    }
+  ]
+}

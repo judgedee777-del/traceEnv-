@@ -1,0 +1,15 @@
+{"type":"absent_probe","target":"Window","name":"__playwright","ctx_origin":"https://demo.example.test"}
+{"type":"absent_probe","target":"Window","name":"_phantom","ctx_origin":"https://demo.example.test"}
+{"type":"absent_probe","target":"Window","name":"__app_bootstrapped","ctx_origin":"https://demo.example.test"}
+{"type":"host_mutation","target":"Window","name":"__app_bootstrapped","ctx_origin":"https://demo.example.test"}
+{"type":"iface_probe","member":"Navigator","state":"present","ctx_origin":"https://demo.example.test"}
+{"type":"iface_probe","member":"HTMLCanvasElement","state":"present","ctx_origin":"https://demo.example.test"}
+{"type":"iface_probe","member":"WebGLRenderingContext","state":"present","ctx_origin":"https://demo.example.test"}
+{"type":"iface_probe","member":"Crypto","state":"present","ctx_origin":"https://demo.example.test"}
+{"type":"get","interface":"Navigator","member":"get userAgent","value":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36","ctx_origin":"https://demo.example.test","stack":[{"func":"runEnvironmentChecks","file":"https://demo.example.test/static/mock_guard_sdk.js","line":18}]}
+{"type":"get","interface":"Navigator","member":"get webdriver","value":false,"ctx_origin":"https://demo.example.test","stack":[{"func":"runEnvironmentChecks","file":"https://demo.example.test/static/mock_guard_sdk.js","line":21}]}
+{"type":"get","interface":"Navigator","member":"get customGuardSeed","value":"demo-seed-2026","ctx_origin":"https://demo.example.test","stack":[{"func":"runEnvironmentChecks","file":"https://demo.example.test/static/mock_guard_sdk.js","line":50}]}
+{"type":"call","interface":"HTMLCanvasElement","member":"getContext","args":["2d"],"return":"[object CanvasRenderingContext2D]","ctx_origin":"https://demo.example.test","stack":[{"func":"runEnvironmentChecks","file":"https://demo.example.test/static/mock_guard_sdk.js","line":41}]}
+{"type":"get","interface":"Document","member":"get cookie","value":"sid=demo_session_001","ctx_origin":"https://demo.example.test","stack":[{"func":"sign","file":"https://demo.example.test/static/mock_guard_sdk.js","line":66}]}
+{"type":"get","interface":"Screen","member":"get width","value":1920,"ctx_origin":"https://demo.example.test","stack":[{"func":"sign","file":"https://demo.example.test/static/mock_guard_sdk.js","line":68}]}
+{"type":"call","interface":"Performance","member":"now","args":[],"return":123.45,"ctx_origin":"https://demo.example.test","stack":[{"func":"sign","file":"https://demo.example.test/static/mock_guard_sdk.js","line":70}]}

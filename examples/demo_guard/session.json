@@ -1,0 +1,11 @@
+{
+  "url": "https://demo.example.test/app",
+  "profile": "chrome",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+  "language": "zh-CN",
+  "screen_width": 1920,
+  "screen_height": 1080,
+  "inner_width": 1440,
+  "inner_height": 900,
+  "cookie": "sid=demo_session_001"
+}
