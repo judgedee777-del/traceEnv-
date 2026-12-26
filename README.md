@@ -22,9 +22,11 @@
   <a href="#性能压测与-40-项反检测矩阵">📊 性能与反检测</a> ·
   <a href="#核心模块详解">🧩 模块详解</a> ·
   <a href="#6-阶段工作流端到端演示">🖥️ 实战演示</a> ·
-  <a href="#使用规范与最佳实践">📐 使用规范</a> ·
+  <a href="#上游生态与致谢">🤝 上游生态</a> ·
   <a href="#深度技术文档">📚 文档索引</a>
 </p>
+
+> **上游生态说明**：本项目 Stage 1 的内核级取证与轨迹日志协议适配自开源项目 [**qdykernel/ruyiPage**](https://github.com/qdykernel/ruyiPage) 配套定制 Firefox 内核的 **DOMTrace / JSCall（`MOZ_DOM_*`）** 追踪体系，详见 [上游生态与致谢](#上游生态与致谢) 及 [接入指南](docs/capture-adapter.md)。
 
 </div>
 
@@ -228,6 +230,22 @@ traceEnv/
 ├── tests/                           # Node 5 项 + Python 9 项自动化测试套件
 └── docs/                            # 封面图、实测可视化图表 + 4 篇深度技术手册
 ```
+
+---
+
+## 上游生态与致谢
+
+`traceEnv` 的日志解析协议（`page_domtrace.jsonl`、`JSCT` 二进制调用流、`absent_probe / host_mutation / iface_probe` 宿主探测事件）与 Stage 1 实机取证思路，建立在开源项目 **[qdykernel/ruyiPage](https://github.com/qdykernel/ruyiPage)** 提供的定制 Firefox 内核 **DOMTrace / JSCall（`MOZ_DOM_*` 追踪能力）** 之上。在此向原作者与社区贡献者致以诚挚感谢！
+
+### 生态分工与版权边界
+
+| 层级 | 负责项目 | 核心职责 | 开源协议 |
+| :--- | :--- | :--- | :---: |
+| **底层内核与实时取证** | **[qdykernel/ruyiPage](https://github.com/qdykernel/ruyiPage)**<br>（含 DOMTrace / JSCall / `jscall_decode.py`） | C++ 内核级 DOM/API 追踪、指纹伪装、二进制 JSCall 录制与解码 | BSD-3-Clause / MPL 2.0 |
+| **上层分析、沙箱与工作流** | **`traceEnv`（本仓库）** | 6 阶段 AI-CLI 编排、加密初判、单次遍历真差集对账、40 项反检测 Node 隔离沙箱基座、`--daemon` 常驻管道 | MIT |
+
+- **合规解耦引入**：为尊重上游版权与保持协议清晰，本仓库**不复制也不分发**上游 Firefox 二进制或 MPL 2.0 解码器源码，而是通过可选依赖 `pip install -e ".[capture]"` 与环境变量适配器按需对接（详见 [docs/capture-adapter.md](docs/capture-adapter.md)）。
+- **离线独立可用**：即使不安装上游浏览器，`traceEnv` 自身 40 项反检测沙箱、分层补丁、CLI 工作流与脱敏靶场 `examples/demo_guard` 仍可 100% 独立运行。
 
 ---
 
